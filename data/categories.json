@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Face",
+    "slug": "face",
+    "subcategories": [
+      {
+        "name": "Moisturizers",
+        "slug": "moisturizers",
+        "productCount": 4
+      },
+      {
+        "name": "Eye Care",
+        "slug": "eye",
+        "productCount": 1
+      },
+      {
+        "name": "Serums",
+        "slug": "serums",
+        "productCount": 4
+      },
+      {
+        "name": "Treatments",
+        "slug": "treatments",
+        "productCount": 16
+      }
+    ]
+  },
+  {
+    "name": "Body & Hair",
+    "slug": "body-hair",
+    "subcategories": [
+      {
+        "name": "Body Care",
+        "slug": "body-care",
+        "productCount": 11
+      },
+      {
+        "name": "Deodorant",
+        "slug": "deodorant",
+        "productCount": 3
+      },
+      {
+        "name": "Hair Care",
+        "slug": "hair-care",
+        "productCount": 2
+      },
+      {
+        "name": "Hand Care",
+        "slug": "hand-care",
+        "productCount": 2
+      }
+    ]
+  },
+  {
+    "name": "Extras",
+    "slug": "extras",
+    "subcategories": [
+      {
+        "name": "Travel Essentials",
+        "slug": "travel-essentials",
+        "productCount": 2
+      },
+      {
+        "name": "Goods",
+        "slug": "goods",
+        "productCount": 10
+      }
+    ]
+  }
+]

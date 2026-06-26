@@ -1,0 +1,40 @@
+{
+  "name": "ursa-major",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:clean": "node -e \"try{require('fs').rmSync('.next',{recursive:true,force:true})}catch(e){}\" && next dev",
+    "clean": "node -e \"try{require('fs').rmSync('.next',{recursive:true,force:true})}catch(e){}\"",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "import": "npx tsx scripts/import/run.ts",
+    "import:products": "npx tsx scripts/import/import-products.ts",
+    "import:images": "npx tsx scripts/import/download-images.ts",
+    "import:json": "npx tsx scripts/import/generate-json.ts"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.1.1",
+    "@react-three/fiber": "^9.1.0",
+    "@studio-freight/react-lenis": "^0.0.47",
+    "framer-motion": "^12.4.7",
+    "gsap": "^3.12.7",
+    "next": "15.2.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.175.0",
+    "eslint": "^9",
+    "eslint-config-next": "15.2.3",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "tsx": "^4.22.4",
+    "typescript": "^5"
+  }
+}
